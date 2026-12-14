@@ -27,6 +27,15 @@
   </head>
   <body class="bg-white text-[#172B42] antialiased selection:bg-[#19A9D6]/20 selection:text-[#123B70]">
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <noscript>
+      <div style="padding:2rem;font-family:sans-serif;text-align:center;color:#123B70;">
+        Please enable JavaScript to view the TAZA PLC corporate website.
+      </div>
+    </noscript>
+    <script
+      type="module"
+      src="/src/main.tsx"
+      onerror="document.getElementById('root').innerHTML='<div style=&quot;max-width:560px;margin:4rem auto;padding:2rem;font-family:system-ui,sans-serif;border:1px solid #E3EAF1;border-radius:12px;color:#172B42;&quot;><h1 style=&quot;color:#123B70;margin:0 0 0.75rem;&quot;>TAZA PLC — Build Required for GitHub Pages</h1><p style=&quot;color:#64748B;line-height:1.6;margin:0;&quot;>GitHub Pages is currently serving the unbuilt source repository instead of the compiled <code>dist</code> output. In your GitHub repository, open <strong>Settings &rarr; Pages &rarr; Build and deployment &rarr; Source</strong> and select <strong>GitHub Actions</strong>, then re-run the deploy workflow.</p></div>'"
+    ></script>
   </body>
 </html>
